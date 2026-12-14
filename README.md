@@ -55,14 +55,17 @@ This project analyses supermarket sales performance and customer behaviour using
 ### 1. Sales Overview
 
 Provides an interactive overview of sales trends, product categories, branch performance, payment methods and customer types.
+![Sales Overview](01%20-%20Sales%20Overview.png)
 
 ### 2. Monthly Sales Analysis
 
 Evaluates monthly revenue, previous month sales and month-over-month growth using DAX measures and conditional formatting.
+![Monthly Sales Analysis](02%20-%20Monthly%20Sales%20Analysis.png)
 
 ### 3. Business Insights & Recommendations
 
 Communicates key analytical findings and proposed business improvements.
+![Business Insights](03%20-%20Business%20Insights.png)
 
 ## Key Findings
 
