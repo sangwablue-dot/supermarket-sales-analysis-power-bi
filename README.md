@@ -60,7 +60,7 @@ Provides an interactive overview of sales trends, product categories, branch per
 ### 2. Monthly Sales Analysis
 
 Evaluates monthly revenue, previous month sales and month-over-month growth using DAX measures and conditional formatting.
-![Monthly Sales Analysis](02%20-%20Monthly%20Sales%20Analysis.png)
+![Monthly Sales Analysis](![Business Insights](Screenshot 2026-12-14 093743)
 
 ### 3. Business Insights & Recommendations
 
